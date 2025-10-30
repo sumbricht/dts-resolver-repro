@@ -1,0 +1,20 @@
+{
+  "name": "dts-resolver-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dts-resolver": "^2.1.2",
+    "oxc-resolver": "^11.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2"
+  }
+}
